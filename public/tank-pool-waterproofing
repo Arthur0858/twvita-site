@@ -32,7 +32,7 @@
   <meta name="twitter:image" content="https://twvita.com.tw/assets/images/twvita-social-card-20260617.jpg">
   <meta name="twitter:image:alt" content="臺灣耘達防水工程公司分享圖">
   <link rel="preload" as="image" href="/assets/images/private-tank-lining-720.webp" imagesrcset="/assets/images/private-tank-lining-720.webp 720w, /assets/images/private-tank-lining-1200.webp 1200w, /assets/images/private-tank-lining.webp 1448w" imagesizes="(max-width: 760px) 100vw, 50vw" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/styles-20261220-polish.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-editorial.css">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -318,6 +318,20 @@
             <p>建議保留可進入檢查的條件，並記錄出入口、接縫、轉角與曾滲水位置。若日後有異常，可先從這些位置判斷是否需要局部修補。</p>
           </details>
         </div>
+      </div>
+    </section>
+    <section class="section process-section" aria-labelledby="tank-steps-title">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow">修繕流程</p>
+          <h2 id="tank-steps-title">從漏水反映到完工，四個步驟一次看懂。</h2>
+        </div>
+        <ol class="step-list">
+          <li class="step-card"><span class="step-num" aria-hidden="true">01</span><h3>滲漏通報</h3><p>來電或來信說明水塔、水箱或池體位置與滲水狀況。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">02</span><h3>現場勘查</h3><p>查看裂縫、接縫、內襯與出入口、排空等條件。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">03</span><h3>施工修繕</h3><p>依池體條件安排修繕範圍、順序與停用時間。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">04</span><h3>完工確認</h3><p>一起確認修繕範圍，並說明日後檢查與清潔方式。</p></li>
+        </ol>
       </div>
     </section>
     <section class="cta-band">
