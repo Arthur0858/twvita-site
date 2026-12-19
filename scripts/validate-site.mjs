@@ -45,34 +45,34 @@ const pageSeoExpectations = {
   "roof-waterproofing": {
     canonical: "https://twvita.com.tw/roof-waterproofing",
     currentNav: "屋頂防水",
-    title: "屋頂與設備周邊防水 | 臺灣耘達股份有限公司",
-    description: "雙北地區屋頂防水工程，服務公寓頂樓、社區、店面後場、鐵皮屋及小型廠辦，依屋面老化、水痕、排水坡度、女兒牆與設備基座周邊條件評估，規劃細部收邊與施工。",
+    title: "雙北屋頂漏水修繕與頂樓防水工程 | 臺灣耘達股份有限公司",
+    description: "雙北地區頂樓漏水修繕與屋頂防水工程，涵蓋公寓、社區、鐵皮屋及小型廠辦。依排水坡度、女兒牆與設備基座細部收邊評估，歡迎來電或傳照片洽詢。",
     h1: "屋頂、女兒牆與設備周邊防水工程",
-    ogDescription: "雙北地區屋頂防水工程，服務公寓頂樓、社區、店面後場、鐵皮屋及小型廠辦，依屋面老化、水痕、排水坡度、女兒牆與設備基座周邊條件評估，規劃細部收邊與施工。",
+    ogDescription: "雙北地區頂樓漏水修繕與屋頂防水工程，涵蓋公寓、社區、鐵皮屋及小型廠辦。依排水坡度、女兒牆與設備基座細部收邊評估，歡迎來電或傳照片洽詢。",
   },
   "roof-waterproofing.html": {
     canonical: "https://twvita.com.tw/roof-waterproofing",
     currentNav: "屋頂防水",
-    title: "屋頂與設備周邊防水 | 臺灣耘達股份有限公司",
-    description: "雙北地區屋頂防水工程，服務公寓頂樓、社區、店面後場、鐵皮屋及小型廠辦，依屋面老化、水痕、排水坡度、女兒牆與設備基座周邊條件評估，規劃細部收邊與施工。",
+    title: "雙北屋頂漏水修繕與頂樓防水工程 | 臺灣耘達股份有限公司",
+    description: "雙北地區頂樓漏水修繕與屋頂防水工程，涵蓋公寓、社區、鐵皮屋及小型廠辦。依排水坡度、女兒牆與設備基座細部收邊評估，歡迎來電或傳照片洽詢。",
     h1: "屋頂、女兒牆與設備周邊防水工程",
-    ogDescription: "雙北地區屋頂防水工程，服務公寓頂樓、社區、店面後場、鐵皮屋及小型廠辦，依屋面老化、水痕、排水坡度、女兒牆與設備基座周邊條件評估，規劃細部收邊與施工。",
+    ogDescription: "雙北地區頂樓漏水修繕與屋頂防水工程，涵蓋公寓、社區、鐵皮屋及小型廠辦。依排水坡度、女兒牆與設備基座細部收邊評估，歡迎來電或傳照片洽詢。",
   },
   "tank-pool-waterproofing": {
     canonical: "https://twvita.com.tw/tank-pool-waterproofing",
     currentNav: "水塔水池",
-    title: "水塔、水箱與池體防水 | 臺灣耘達股份有限公司",
-    description: "雙北地區水塔水池防水工程，服務住家水塔、社區水箱、蓄水池與景觀池，依池體結構、裂縫接縫、表面狀況、出入口及排空條件評估，兼顧施工順序與後續檢查維護。",
+    title: "水塔蓄水池漏水修繕與池體防水 | 臺灣耘達股份有限公司",
+    description: "雙北地區水塔、水箱與蓄水池漏水修繕及池體防水工程。30年以上施工經驗，依裂縫接縫與排空條件評估規劃，歡迎來電或傳照片洽詢現場評估。",
     h1: "水塔、水箱與池體防水工程",
-    ogDescription: "雙北地區水塔水池防水工程，服務住家水塔、社區水箱、蓄水池與景觀池，依池體結構、裂縫接縫、表面狀況、出入口及排空條件評估，兼顧施工順序與後續檢查維護。",
+    ogDescription: "雙北地區水塔、水箱與蓄水池漏水修繕及池體防水工程。30年以上施工經驗，依裂縫接縫與排空條件評估規劃，歡迎來電或傳照片洽詢現場評估。",
   },
   "tank-pool-waterproofing.html": {
     canonical: "https://twvita.com.tw/tank-pool-waterproofing",
     currentNav: "水塔水池",
-    title: "水塔、水箱與池體防水 | 臺灣耘達股份有限公司",
-    description: "雙北地區水塔水池防水工程，服務住家水塔、社區水箱、蓄水池與景觀池，依池體結構、裂縫接縫、表面狀況、出入口及排空條件評估，兼顧施工順序與後續檢查維護。",
+    title: "水塔蓄水池漏水修繕與池體防水 | 臺灣耘達股份有限公司",
+    description: "雙北地區水塔、水箱與蓄水池漏水修繕及池體防水工程。30年以上施工經驗，依裂縫接縫與排空條件評估規劃，歡迎來電或傳照片洽詢現場評估。",
     h1: "水塔、水箱與池體防水工程",
-    ogDescription: "雙北地區水塔水池防水工程，服務住家水塔、社區水箱、蓄水池與景觀池，依池體結構、裂縫接縫、表面狀況、出入口及排空條件評估，兼顧施工順序與後續檢查維護。",
+    ogDescription: "雙北地區水塔、水箱與蓄水池漏水修繕及池體防水工程。30年以上施工經驗，依裂縫接縫與排空條件評估規劃，歡迎來電或傳照片洽詢現場評估。",
   },
   "projects": {
     canonical: "https://twvita.com.tw/projects",
@@ -93,18 +93,18 @@ const pageSeoExpectations = {
   "contact": {
     canonical: "https://twvita.com.tw/contact",
     currentNav: "聯絡我們",
-    title: "聯絡我們 | 臺灣耘達股份有限公司",
-    description: "聯絡臺灣耘達股份有限公司，洽詢雙北地區屋頂、水塔水池與設備周邊防水工程；請先說明建築類型、位置、現況與可施工限制。",
+    title: "雙北防水工程洽詢與評估聯絡 | 臺灣耘達股份有限公司",
+    description: "雙北地區屋頂、水塔水池與設備周邊漏水修繕洽詢，可直接來電 (02)2812-0021 或附照片 Email，先說明建築類型、位置、現況與可施工限制。",
     h1: "防水工程洽詢與現場資料整理",
-    ogDescription: "雙北地區防水工程洽詢，請先說明建築類型、滲漏位置、現況與可施工限制。",
+    ogDescription: "雙北地區防水修繕來電或 Email 洽詢，提供詢價範本協助整理建築類型、滲漏位置、現況與可施工限制。",
   },
   "contact.html": {
     canonical: "https://twvita.com.tw/contact",
     currentNav: "聯絡我們",
-    title: "聯絡我們 | 臺灣耘達股份有限公司",
-    description: "聯絡臺灣耘達股份有限公司，洽詢雙北地區屋頂、水塔水池與設備周邊防水工程；請先說明建築類型、位置、現況與可施工限制。",
+    title: "雙北防水工程洽詢與評估聯絡 | 臺灣耘達股份有限公司",
+    description: "雙北地區屋頂、水塔水池與設備周邊漏水修繕洽詢，可直接來電 (02)2812-0021 或附照片 Email，先說明建築類型、位置、現況與可施工限制。",
     h1: "防水工程洽詢與現場資料整理",
-    ogDescription: "雙北地區防水工程洽詢，請先說明建築類型、滲漏位置、現況與可施工限制。",
+    ogDescription: "雙北地區防水修繕來電或 Email 洽詢，提供詢價範本協助整理建築類型、滲漏位置、現況與可施工限制。",
   },
   "404.html": {
     canonical: "",
@@ -177,6 +177,7 @@ const allowedExternalUrls = new Set([
   "https://twvita.com.tw/assets/images/private-tank-lining.jpg",
   "https://twvita.com.tw/assets/images/site-roof-detail.jpg",
   "https://twvita.com.tw/assets/images/twvita-social-card-20260617.jpg",
+  "https://www.googletagmanager.com/gtag/js",
 ]);
 
 const priorityImageExpectations = {
@@ -485,7 +486,7 @@ const readImageSize = (() => {
 
 const worker = read("public/_worker.js");
 const siteJs = read("public/assets/site-20261104-menu.js");
-const styles = read("public/assets/styles-20260617-audit96.css");
+const styles = read("public/assets/styles-20261220-polish.css");
 
 function cssBraceSummary(css) {
   let depth = 0;
@@ -533,9 +534,9 @@ if (fs.existsSync(path.join(publicDir, "assets", "styles.css"))) {
 }
 const versionedStylesheets = fs
   .readdirSync(path.join(publicDir, "assets"))
-  .filter((fileName) => /^styles-20260617-audit\d+\.css$/.test(fileName));
-if (versionedStylesheets.length !== 1 || versionedStylesheets[0] !== "styles-20260617-audit96.css") {
-  issues.push(`assets: expected only styles-20260617-audit96.css, found ${versionedStylesheets.join(", ")}`);
+  .filter((fileName) => /^styles-(?:20260617-audit\d+|20261220-polish)\.css$/.test(fileName));
+if (versionedStylesheets.length !== 1 || versionedStylesheets[0] !== "styles-20261220-polish.css") {
+  issues.push(`assets: expected only styles-20261220-polish.css, found ${versionedStylesheets.join(", ")}`);
 }
 if (worker.includes("unsafe-inline")) {
   issues.push("_worker.js: CSP must not contain unsafe-inline");
@@ -546,6 +547,23 @@ if (!worker.includes("https://static.cloudflareinsights.com")) {
 if (!worker.includes("https://cloudflareinsights.com")) {
   issues.push("_worker.js: CSP missing Cloudflare Insights connect allowlist");
 }
+if (!worker.includes("https://www.googletagmanager.com")) {
+  issues.push("_worker.js: CSP missing Google Tag Manager script allowlist");
+}
+if (!worker.includes("https://www.google-analytics.com")) {
+  issues.push("_worker.js: CSP missing Google Analytics connect allowlist");
+}
+const ga4JsPath = path.join(publicDir, "assets", "ga4-20261220.js");
+if (!fs.existsSync(ga4JsPath)) {
+  issues.push("assets: missing public/assets/ga4-20261220.js");
+} else {
+  const ga4Js = fs.readFileSync(ga4JsPath, "utf8");
+  for (const requiredGa4Token of ["G-GXN0Q2J6X6", "phone_click", "email_click", "quote_template_copy"]) {
+    if (!ga4Js.includes(requiredGa4Token)) {
+      issues.push(`ga4-20261220.js: missing ${requiredGa4Token}`);
+    }
+  }
+}
 if (!worker.includes('headers.set("X-Robots-Tag", "noindex, nofollow")')) {
   issues.push("_worker.js: 404 responses should set X-Robots-Tag noindex, nofollow");
 }
@@ -555,7 +573,7 @@ if (!worker.includes('headers.delete("Access-Control-Allow-Origin")')) {
 if (!worker.includes('headers.set("Content-Language", "zh-Hant-TW")')) {
   issues.push("_worker.js: text responses should declare Content-Language zh-Hant-TW");
 }
-if (!worker.includes('url.pathname === "/assets/styles.css"') || !worker.includes("styles-20260617-audit(?:6[2-9]|7[0-9]|8[0-9]|9[0-5])") || !worker.includes('"Cache-Control": "public, max-age=0, must-revalidate, no-transform"')) {
+if (!worker.includes('url.pathname === "/assets/styles.css"') || !worker.includes("styles-20260617-audit(?:6[2-9]|7[0-9]|8[0-9]|9[0-6])") || !worker.includes('"Cache-Control": "public, max-age=0, must-revalidate, no-transform"')) {
   issues.push("_worker.js: obsolete versioned stylesheets should be intercepted with an uncached 404");
 }
 if (!worker.includes('url.pathname === "/robots.txt"') || !worker.includes('"Cache-Control", "public, max-age=3600, must-revalidate, no-transform"')) {
@@ -852,7 +870,7 @@ for (const file of htmlFiles) {
   if (!html.includes('<script src="/assets/site-20261104-menu.js" defer></script>')) {
     issues.push(`${file}: expected the current versioned site script`);
   }
-  if (!html.includes('<link rel="stylesheet" href="/assets/styles-20260617-audit96.css">')) {
+  if (!html.includes('<link rel="stylesheet" href="/assets/styles-20261220-polish.css">')) {
     issues.push(`${file}: should use the cache-fresh stylesheet file`);
   }
   if (file === "404.html" && !html.includes('<meta name="robots" content="noindex, nofollow">')) {
@@ -896,10 +914,10 @@ for (const file of htmlFiles) {
     if (!html.includes('<div class="cta-actions">\n            <a class="button" href="tel:+886228120021" aria-label="來電洽詢臺灣耘達防水工程">來電洽詢</a>\n            <a class="button secondary" href="mailto:')) {
       issues.push(`${file}: contact lower phone button should use the short 來電洽詢 label before the Email action`);
     }
-    if (!html.includes('property="og:description" content="雙北地區防水工程洽詢，請先說明建築類型、滲漏位置、現況與可施工限制。"')) {
+    if (!html.includes('property="og:description" content="雙北地區防水修繕來電或 Email 洽詢，提供詢價範本協助整理建築類型、滲漏位置、現況與可施工限制。"')) {
       issues.push(`${file}: contact Open Graph description should match the current inquiry guidance`);
     }
-    if (!html.includes('name="twitter:description" content="雙北地區防水工程洽詢，請先說明建築類型、滲漏位置、現況與可施工限制。"')) {
+    if (!html.includes('name="twitter:description" content="雙北地區防水修繕來電或 Email 洽詢，提供詢價範本協助整理建築類型、滲漏位置、現況與可施工限制。"')) {
       issues.push(`${file}: contact Twitter description should match the current inquiry guidance`);
     }
   }
@@ -1185,7 +1203,7 @@ for (const file of htmlFiles) {
   if ((file === "roof-waterproofing" || file === "roof-waterproofing.html") && !html.includes("服務雙北地區，針對屋面老化")) {
     issues.push(`${file}: roof page visible service-area copy should use 雙北地區`);
   }
-  if ((file === "roof-waterproofing" || file === "roof-waterproofing.html") && !html.includes('content="雙北地區屋頂防水工程，服務公寓頂樓、社區、店面後場、鐵皮屋及小型廠辦，依屋面老化、水痕、排水坡度、女兒牆與設備基座周邊條件評估，規劃細部收邊與施工。"')) {
+  if ((file === "roof-waterproofing" || file === "roof-waterproofing.html") && !html.includes('content="雙北地區頂樓漏水修繕與屋頂防水工程，涵蓋公寓、社區、鐵皮屋及小型廠辦。依排水坡度、女兒牆與設備基座細部收邊評估，歡迎來電或傳照片洽詢。"')) {
     issues.push(`${file}: roof social descriptions should use the current 雙北地區 wording`);
   }
   if ((file === "roof-waterproofing" || file === "roof-waterproofing.html") && html.includes("設備周邊滲漏處理，依排水與細部收邊規劃。")) {
@@ -1197,7 +1215,7 @@ for (const file of htmlFiles) {
   if ((file === "tank-pool-waterproofing" || file === "tank-pool-waterproofing.html") && !html.includes("服務雙北地區，針對蓄水空間")) {
     issues.push(`${file}: tank/pool visible service-area copy should use 雙北地區`);
   }
-  if ((file === "tank-pool-waterproofing" || file === "tank-pool-waterproofing.html") && !html.includes('content="雙北地區水塔水池防水工程，服務住家水塔、社區水箱、蓄水池與景觀池，依池體結構、裂縫接縫、表面狀況、出入口及排空條件評估，兼顧施工順序與後續檢查維護。"')) {
+  if ((file === "tank-pool-waterproofing" || file === "tank-pool-waterproofing.html") && !html.includes('content="雙北地區水塔、水箱與蓄水池漏水修繕及池體防水工程。30年以上施工經驗，依裂縫接縫與排空條件評估規劃，歡迎來電或傳照片洽詢現場評估。"')) {
     issues.push(`${file}: tank/pool social descriptions should use the current 雙北地區 wording`);
   }
   if ((file === "projects" || file === "projects.html") && !html.includes("請描述滲漏時機與已做過的修補方式")) {

@@ -29,7 +29,13 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
   line-height: 1.7;
+}
+
+p,
+li {
+  text-wrap: pretty;
 }
 
 img {
@@ -222,6 +228,7 @@ h3 {
   margin: 0;
   line-height: 1.22;
   letter-spacing: 0;
+  text-wrap: balance;
 }
 
 h1 {
@@ -293,6 +300,7 @@ h1 {
   color: #fff;
   font-weight: 700;
   text-decoration: none;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 150ms ease, box-shadow 150ms ease;
 }
 
 .button.secondary {
@@ -303,7 +311,20 @@ h1 {
 .button:hover {
   border-color: var(--green-deep);
   background: var(--green-deep);
+  border-color: color-mix(in srgb, var(--green) 80%, #000);
+  background: color-mix(in srgb, var(--green) 80%, #000);
   color: #fff;
+}
+
+.button.secondary:hover {
+  border-color: var(--green-deep);
+  background: var(--soft);
+  background: color-mix(in srgb, var(--green) 10%, var(--panel));
+  color: var(--green-deep);
+}
+
+.button:active {
+  transform: translateY(1px);
 }
 
 .hero-media {
@@ -749,6 +770,24 @@ h1 {
   border-color: #fff;
   background: #fff;
   color: var(--green-deep);
+}
+
+.cta-band .button:hover {
+  border-color: #fff;
+  background: var(--soft);
+  color: var(--green-deep);
+}
+
+.cta-band .button.secondary {
+  border-color: rgba(255, 255, 255, 0.72);
+  background: transparent;
+  color: #fff;
+}
+
+.cta-band .button.secondary:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
 }
 
 .contact-grid {
