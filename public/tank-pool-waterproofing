@@ -32,7 +32,7 @@
   <meta name="twitter:image" content="https://twvita.com.tw/assets/images/twvita-social-card-20260617.jpg">
   <meta name="twitter:image:alt" content="臺灣耘達防水工程公司分享圖">
   <link rel="preload" as="image" href="/assets/images/private-tank-lining-720.webp" imagesrcset="/assets/images/private-tank-lining-720.webp 720w, /assets/images/private-tank-lining-1200.webp 1200w, /assets/images/private-tank-lining.webp 1448w" imagesizes="(max-width: 760px) 100vw, 50vw" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/styles-20261220-editorial.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-cinema.css">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -274,30 +274,31 @@
   </script>
 </head>
 <body>
+  <div class="cinema-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main">跳到主要內容</a>
   <header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="臺灣耘達首頁"><span class="brand-mark"><img src="/assets/images/vita-icon.png?v=20260617-audit96" width="512" height="512" alt="" aria-hidden="true" decoding="async"></span><span><strong>臺灣耘達股份有限公司</strong><span>專業防水工程公司</span></span></a><span class="service-area">目前服務範圍：雙北地區</span><button class="menu-button" type="button" data-menu-button aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button><nav class="site-nav" id="site-nav" data-site-nav aria-label="主選單"><a href="/">首頁</a><a href="/about">公司簡介</a><a href="/roof-waterproofing">屋頂防水</a><a href="/tank-pool-waterproofing" aria-current="page">水塔水池</a><a href="/projects">工程實績</a><a href="/contact">聯絡我們</a></nav></div></header>
   <main id="main" tabindex="-1">
-    <section class="page-title"><div class="section-inner"><p class="eyebrow">水塔水池</p><h1>水塔、水箱與池體防水工程</h1><p>服務雙北地區，針對蓄水空間裂縫、接縫、內襯老化與出入口條件安排防水評估。</p></div></section>
+    <section class="page-title page-title-cinema"><div class="section-inner"><p class="eyebrow">水塔水池</p><h1>水塔、水箱與池體防水工程</h1><p>服務雙北地區，針對蓄水空間裂縫、接縫、內襯老化與出入口條件安排防水評估。</p></div></section>
     <section class="section">
       <div class="section-inner split">
-        <div class="text-flow">
+        <div class="text-flow" data-reveal>
           <h2>蓄水空間要先看結構、表面與可施工條件。</h2>
           <p>水池、水箱或景觀池滲水，常牽涉裂縫、施工縫、表面老化、穿管與角隅收邊。若基礎條件可行，可評估以防水系統更新面層，降低破壞範圍。</p>
           <p>常見案場包含住家水塔、社區水箱、蓄水池、生態池、景觀池與小型游泳池。</p>
         </div>
-        <picture>
+        <picture data-reveal="media">
           <source srcset="/assets/images/private-tank-lining-720.webp 720w, /assets/images/private-tank-lining-1200.webp 1200w, /assets/images/private-tank-lining.webp 1448w" sizes="(max-width: 760px) 100vw, 50vw" type="image/webp">
           <img src="/assets/images/private-tank-lining.jpg" width="1448" height="1086" alt="水箱與池體內襯防水處理" fetchpriority="high" decoding="async">
         </picture>
       </div>
     </section>
-    <section class="section">
+    <section class="section cinema-dark">
       <div class="section-inner">
         <div class="section-head"><p class="eyebrow">施作前判斷</p><h2>池體修繕要兼顧使用安全、耐久與維護。</h2><p>施工前會確認池體尺寸、出入口、排空條件、既有表面狀況與日後檢修方式，再安排施工順序。</p></div>
         <div class="grid three">
-          <article class="card"><div class="card-body"><h3>結構與表面</h3><p>確認裂縫、接縫、舊內襯、表面附著與基層穩定度。</p></div></article>
-          <article class="card"><div class="card-body"><h3>施工窗口</h3><p>依清空、乾燥、可進出空間與恢復使用要求規劃。</p></div></article>
-          <article class="card"><div class="card-body"><h3>後續維護</h3><p>保留日後局部檢查、清潔與修補的可行性。</p></div></article>
+          <article class="card" data-reveal><div class="card-body"><h3>結構與表面</h3><p>確認裂縫、接縫、舊內襯、表面附著與基層穩定度。</p></div></article>
+          <article class="card" data-reveal><div class="card-body"><h3>施工窗口</h3><p>依清空、乾燥、可進出空間與恢復使用要求規劃。</p></div></article>
+          <article class="card" data-reveal><div class="card-body"><h3>後續維護</h3><p>保留日後局部檢查、清潔與修補的可行性。</p></div></article>
         </div>
       </div>
     </section>
@@ -327,20 +328,21 @@
           <h2 id="tank-steps-title">從漏水反映到完工，四個步驟一次看懂。</h2>
         </div>
         <ol class="step-list">
-          <li class="step-card"><span class="step-num" aria-hidden="true">01</span><h3>滲漏通報</h3><p>來電或來信說明水塔、水箱或池體位置與滲水狀況。</p></li>
-          <li class="step-card"><span class="step-num" aria-hidden="true">02</span><h3>現場勘查</h3><p>查看裂縫、接縫、內襯與出入口、排空等條件。</p></li>
-          <li class="step-card"><span class="step-num" aria-hidden="true">03</span><h3>施工修繕</h3><p>依池體條件安排修繕範圍、順序與停用時間。</p></li>
-          <li class="step-card"><span class="step-num" aria-hidden="true">04</span><h3>完工確認</h3><p>一起確認修繕範圍，並說明日後檢查與清潔方式。</p></li>
+          <li class="step-card" data-reveal><span class="step-num" aria-hidden="true">01</span><h3>滲漏通報</h3><p>來電或來信說明水塔、水箱或池體位置與滲水狀況。</p></li>
+          <li class="step-card" data-reveal><span class="step-num" aria-hidden="true">02</span><h3>現場勘查</h3><p>查看裂縫、接縫、內襯與出入口、排空等條件。</p></li>
+          <li class="step-card" data-reveal><span class="step-num" aria-hidden="true">03</span><h3>施工修繕</h3><p>依池體條件安排修繕範圍、順序與停用時間。</p></li>
+          <li class="step-card" data-reveal><span class="step-num" aria-hidden="true">04</span><h3>完工確認</h3><p>一起確認修繕範圍，並說明日後檢查與清潔方式。</p></li>
         </ol>
       </div>
     </section>
     <section class="cta-band">
-      <div class="section-inner"><div><h2>可先準備照片與尺寸資料。</h2><p>建議提供容量或尺寸、出入口位置、滲水照片、曾修補方式與可施工時段。</p></div><div class="cta-actions"><a class="button" href="tel:+886228120021" aria-label="來電洽詢臺灣耘達防水工程">來電洽詢</a><a class="button secondary" href="mailto:vitawaterproof@gmail.com?subject=%E8%87%BA%E7%81%A3%E8%80%98%E9%81%94%E9%98%B2%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%A9%95%E4%BC%B0&amp;body=%E5%BB%BA%E7%AF%89%E9%A1%9E%E5%9E%8B%EF%BC%9A%0A%E5%95%8F%E9%A1%8C%E4%BD%8D%E7%BD%AE%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%B0%BA%E5%AF%B8%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%EF%BC%9A%0A%E5%8F%AF%E8%81%AF%E7%B5%A1%E6%99%82%E9%96%93%EF%BC%9A" data-email-link aria-label="Email 洽詢臺灣耘達">Email 傳照片詢問</a></div></div>
+      <div class="section-inner" data-reveal><div><h2>可先準備照片與尺寸資料。</h2><p>建議提供容量或尺寸、出入口位置、滲水照片、曾修補方式與可施工時段。</p></div><div class="cta-actions"><a class="button" href="tel:+886228120021" aria-label="來電洽詢臺灣耘達防水工程">來電洽詢</a><a class="button secondary" href="mailto:vitawaterproof@gmail.com?subject=%E8%87%BA%E7%81%A3%E8%80%98%E9%81%94%E9%98%B2%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%A9%95%E4%BC%B0&amp;body=%E5%BB%BA%E7%AF%89%E9%A1%9E%E5%9E%8B%EF%BC%9A%0A%E5%95%8F%E9%A1%8C%E4%BD%8D%E7%BD%AE%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%B0%BA%E5%AF%B8%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%EF%BC%9A%0A%E5%8F%AF%E8%81%AF%E7%B5%A1%E6%99%82%E9%96%93%EF%BC%9A" data-email-link aria-label="Email 洽詢臺灣耘達">Email 傳照片詢問</a></div></div>
     </section>
   </main>
   <nav class="sticky-contact" aria-label="快速聯絡"><a href="tel:+886228120021" aria-label="來電洽詢臺灣耘達防水工程">來電洽詢</a><a href="mailto:vitawaterproof@gmail.com?subject=%E8%87%BA%E7%81%A3%E8%80%98%E9%81%94%E9%98%B2%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%A9%95%E4%BC%B0&amp;body=%E5%BB%BA%E7%AF%89%E9%A1%9E%E5%9E%8B%EF%BC%9A%0A%E5%95%8F%E9%A1%8C%E4%BD%8D%E7%BD%AE%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%B0%BA%E5%AF%B8%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%EF%BC%9A%0A%E5%8F%AF%E8%81%AF%E7%B5%A1%E6%99%82%E9%96%93%EF%BC%9A" data-email-link aria-label="Email 洽詢臺灣耘達">Email 洽詢</a></nav>
   <footer class="site-footer"><div class="footer-inner"><div><strong>臺灣耘達股份有限公司</strong><div class="small">11172 台北市士林區永平街9巷16號</div><div class="small">TEL：<a href="tel:+886228120021" aria-label="臺灣耘達電話 (02)2812-0021">(02)2812-0021</a> / E-mail：<span data-email-text>vitawaterproof [at] gmail.com</span></div></div><div class="footer-links"><a href="/contact">聯絡我們</a><a href="/projects">工程實績</a></div></div></footer>
   <script src="/assets/site-20261104-menu.js" defer></script>
+  <script src="/assets/cinema-20261220.js" defer></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GXN0Q2J6X6"></script>
   <script src="/assets/ga4-20261220.js" defer></script>
 </body>

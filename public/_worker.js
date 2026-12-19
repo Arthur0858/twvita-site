@@ -74,7 +74,7 @@ export default {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>規格頁面已停止提供 | 臺灣耘達股份有限公司</title>
-  <link rel="stylesheet" href="/assets/styles-20261220-editorial.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-cinema.css">
 </head>
 <body>
   <main id="main">
@@ -142,7 +142,7 @@ export default {
       return redirect(url.toString());
     }
 
-    if (url.pathname === "/assets/styles.css" || /^\/assets\/styles-20260617-audit(?:6[2-9]|7[0-9]|8[0-9]|9[0-6])\.css$/.test(url.pathname)) {
+    if (url.pathname === "/assets/styles.css" || /^\/assets\/styles-20260617-audit(?:6[2-9]|7[0-9]|8[0-9]|9[0-6])\.css$/.test(url.pathname) || url.pathname === "/assets/styles-20261220-editorial.css") {
       return withSecurityHeaders(new Response("Not found", {
         status: 404,
         headers: {

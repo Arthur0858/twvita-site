@@ -1,12 +1,14 @@
 export const currentAssets = [
-  "/assets/styles-20261220-editorial.css",
+  "/assets/styles-20261220-cinema.css",
   "/assets/site-20261104-menu.js",
   "/assets/ga4-20261220.js",
+  "/assets/cinema-20261220.js",
   "/assets/images/vita-icon.png?v=20260617-audit96",
 ];
 
 export const obsoleteAssets = [
   "/assets/styles.css",
+  "/assets/styles-20261220-editorial.css",
   "/assets/styles-20260617-audit96.css",
   "/assets/styles-20260617-audit95.css",
   "/assets/styles-20260617-audit94.css",

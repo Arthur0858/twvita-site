@@ -486,7 +486,7 @@ const readImageSize = (() => {
 
 const worker = read("public/_worker.js");
 const siteJs = read("public/assets/site-20261104-menu.js");
-const styles = read("public/assets/styles-20261220-editorial.css");
+const styles = read("public/assets/styles-20261220-cinema.css");
 
 function cssBraceSummary(css) {
   let depth = 0;
@@ -534,9 +534,9 @@ if (fs.existsSync(path.join(publicDir, "assets", "styles.css"))) {
 }
 const versionedStylesheets = fs
   .readdirSync(path.join(publicDir, "assets"))
-  .filter((fileName) => /^styles-(?:20260617-audit\d+|20261220-editorial)\.css$/.test(fileName));
-if (versionedStylesheets.length !== 1 || versionedStylesheets[0] !== "styles-20261220-editorial.css") {
-  issues.push(`assets: expected only styles-20261220-editorial.css, found ${versionedStylesheets.join(", ")}`);
+  .filter((fileName) => /^styles-(?:20260617-audit\d+|20261220-cinema)\.css$/.test(fileName));
+if (versionedStylesheets.length !== 1 || versionedStylesheets[0] !== "styles-20261220-cinema.css") {
+  issues.push(`assets: expected only styles-20261220-cinema.css, found ${versionedStylesheets.join(", ")}`);
 }
 if (worker.includes("unsafe-inline")) {
   issues.push("_worker.js: CSP must not contain unsafe-inline");
@@ -562,6 +562,19 @@ if (!fs.existsSync(ga4JsPath)) {
     if (!ga4Js.includes(requiredGa4Token)) {
       issues.push(`ga4-20261220.js: missing ${requiredGa4Token}`);
     }
+  }
+}
+const cinemaJsPath = path.join(publicDir, "assets", "cinema-20261220.js");
+if (!fs.existsSync(cinemaJsPath)) {
+  issues.push("assets: missing public/assets/cinema-20261220.js");
+} else {
+  const cinemaJsBytes = fs.statSync(cinemaJsPath).size;
+  if (cinemaJsBytes > 2500) {
+    issues.push(`cinema-20261220.js: expected <= 2500 bytes, got ${cinemaJsBytes}`);
+  }
+  const cinemaJs = fs.readFileSync(cinemaJsPath, "utf8");
+  if (/\.style\b|setAttribute\s*\(\s*['"]style['"]/i.test(cinemaJs)) {
+    issues.push("cinema-20261220.js: must not mutate inline styles");
   }
 }
 if (!worker.includes('headers.set("X-Robots-Tag", "noindex, nofollow")')) {
@@ -870,7 +883,7 @@ for (const file of htmlFiles) {
   if (!html.includes('<script src="/assets/site-20261104-menu.js" defer></script>')) {
     issues.push(`${file}: expected the current versioned site script`);
   }
-  if (!html.includes('<link rel="stylesheet" href="/assets/styles-20261220-editorial.css">')) {
+  if (!html.includes('<link rel="stylesheet" href="/assets/styles-20261220-cinema.css">')) {
     issues.push(`${file}: should use the cache-fresh stylesheet file`);
   }
   if (file === "404.html" && !html.includes('<meta name="robots" content="noindex, nofollow">')) {
