@@ -9,7 +9,7 @@ export default {
         "frame-ancestors 'self'",
         "object-src 'none'",
         "img-src 'self' data:",
-        "script-src 'self' 'sha256-U7qyfD13yUnmUxqS39zUsYPHGdaFu3WKz6Zg9tzOUuU=' 'sha256-10cAHQyTpbKBxUCnWpyQA1p4eI1x9ocho6xooIfvAQI=' 'sha256-1s/VkvvNRqLu8DcTDMirQ0LpKaGcupvcRN4PqbEYk+E=' 'sha256-ytZpEug61vJoDuTgfkTAu8z6NxvdzgO1b37KyiYrwjg=' 'sha256-t3m+liQ1dBKz32EsJcWPPjQ7YH8rnJLxqGhVMe1ZWto=' 'sha256-ElBGhLH3wc0gVz6rJw8e2RTA0w4BHzZ96Lr9jG9goEs=' 'sha256-rnnZ2qHBiey+E7FMSNiieqtYkJNhZP3zk32MTLjnDdo=' 'sha256-5cs/twmeT9Ic2CCWBNvC7Ma5AbTQHDHTKOirsCnYlVw=' 'sha256-8jE4hAzOA8QLt7/IiOYNf5aHf1Ap/9gWWGxOgawAYn0=' 'sha256-h8LUEezhttz4c4gdY457PbJ5SAvUYXBdHfKtn1JO9yg=' 'sha256-3csvI4wESiHzrXeehDRmre+GU6nD3IVWnGS291a44lM=' https://static.cloudflareinsights.com https://www.googletagmanager.com",
+        "script-src 'self' 'sha256-cX+e+q4KVYMx4fUMbRGQi9CKveGN4uyQt4drO5ypFHI=' 'sha256-gs8+QsXrO+uDfSm2rbm/iKudUYO6VXLVIpQ2Bab+Ayg=' 'sha256-RDSO25anAHX8fGzHVx7ILGm4gbpvVyNSlWLeohO/ftY=' 'sha256-ytZpEug61vJoDuTgfkTAu8z6NxvdzgO1b37KyiYrwjg=' 'sha256-Go3YbvkE7iuzg6oE8CHcudfNP8LY0DCNvLMQbqAVOVE=' 'sha256-ElBGhLH3wc0gVz6rJw8e2RTA0w4BHzZ96Lr9jG9goEs=' 'sha256-6RLOMOVIzqNrxVXPPqcGfsZla3FaZDZdb/0tYeejYp0=' 'sha256-x5inSy5LkZdDlXi7PapTVDvu9cvrONUbzLg2wpG9NSI=' 'sha256-8jE4hAzOA8QLt7/IiOYNf5aHf1Ap/9gWWGxOgawAYn0=' 'sha256-ENk87+IQCZvzzrcF4Bs2c4Pelf3HYTn28RPGoUjKzTM=' 'sha256-M80nEB9OPkgSYR6VW6qFHh0Mniuqm6ZaaLozZNluSk0=' https://static.cloudflareinsights.com https://www.googletagmanager.com",
         "script-src-attr 'none'",
         "style-src 'self'",
         "style-src-attr 'none'",
@@ -74,7 +74,7 @@ export default {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>規格頁面已停止提供 | 臺灣耘達股份有限公司</title>
-  <link rel="stylesheet" href="/assets/styles-20261220-cinema.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-cinema-v2.css">
 </head>
 <body>
   <main id="main">
@@ -142,7 +142,7 @@ export default {
       return redirect(url.toString());
     }
 
-    if (url.pathname === "/assets/styles.css" || /^\/assets\/styles-20260617-audit(?:6[2-9]|7[0-9]|8[0-9]|9[0-6])\.css$/.test(url.pathname) || url.pathname === "/assets/styles-20261220-editorial.css") {
+    if (url.pathname === "/assets/styles.css" || /^\/assets\/styles-20260617-audit(?:6[2-9]|7[0-9]|8[0-9]|9[0-6])\.css$/.test(url.pathname) || url.pathname === "/assets/styles-20261220-editorial.css" || url.pathname === "/assets/styles-20261220-cinema.css") {
       return withSecurityHeaders(new Response("Not found", {
         status: 404,
         headers: {

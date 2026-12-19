@@ -1,5 +1,5 @@
 export const currentAssets = [
-  "/assets/styles-20261220-cinema.css",
+  "/assets/styles-20261220-cinema-v2.css",
   "/assets/site-20261104-menu.js",
   "/assets/ga4-20261220.js",
   "/assets/cinema-20261220.js",
