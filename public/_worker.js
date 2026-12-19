@@ -74,7 +74,7 @@ export default {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>規格頁面已停止提供 | 臺灣耘達股份有限公司</title>
-  <link rel="stylesheet" href="/assets/styles-20261220-v2.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-editorial.css">
 </head>
 <body>
   <main id="main">

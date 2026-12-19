@@ -12,7 +12,7 @@ const checks = [
   { urlPath: "/tank-pool-waterproofing", localPath: "public/tank-pool-waterproofing", status: 200, type: "text/html" },
   { urlPath: "/projects", localPath: "public/projects", status: 200, type: "text/html" },
   { urlPath: "/contact", localPath: "public/contact", status: 200, type: "text/html" },
-  { urlPath: "/assets/styles-20261220-v2.css", localPath: "public/assets/styles-20261220-v2.css", status: 200, type: "text/css" },
+  { urlPath: "/assets/styles-20261220-editorial.css", localPath: "public/assets/styles-20261220-editorial.css", status: 200, type: "text/css" },
   { urlPath: "/assets/site.js?v=20260617-audit96", localPath: "public/assets/site.js", status: 200, type: "javascript" },
   { urlPath: "/assets/images/vita-icon.png?v=20260617-audit96", localPath: "public/assets/images/vita-icon.png", status: 200, type: "image/png" },
   { urlPath: "/assets/images/twvita-social-card-20260617.jpg", localPath: "public/assets/images/twvita-social-card-20260617.jpg", status: 200, type: "image/jpeg" },
