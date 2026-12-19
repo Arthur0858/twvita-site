@@ -16,14 +16,14 @@ const pages = [
   },
   {
     path: "/roof-waterproofing",
-    title: "屋頂與設備周邊防水 | 臺灣耘達股份有限公司",
+    title: "雙北屋頂漏水修繕與頂樓防水工程 | 臺灣耘達股份有限公司",
     h1: "屋頂、女兒牆與設備周邊防水工程",
     requiredDescriptionTerms: ["雙北地區", "屋頂防水", "排水", "設備基座"],
     allowMatchingOgDescription: true,
   },
   {
     path: "/tank-pool-waterproofing",
-    title: "水塔、水箱與池體防水 | 臺灣耘達股份有限公司",
+    title: "水塔蓄水池漏水修繕與池體防水 | 臺灣耘達股份有限公司",
     h1: "水塔、水箱與池體防水工程",
     requiredDescriptionTerms: ["雙北地區", "水塔", "水箱", "池體"],
     allowMatchingOgDescription: true,
@@ -36,7 +36,7 @@ const pages = [
   },
   {
     path: "/contact",
-    title: "聯絡我們 | 臺灣耘達股份有限公司",
+    title: "雙北防水工程洽詢與評估聯絡 | 臺灣耘達股份有限公司",
     h1: "防水工程洽詢與現場資料整理",
     requiredDescriptionTerms: ["雙北地區", "建築類型", "現況", "可施工限制"],
   },

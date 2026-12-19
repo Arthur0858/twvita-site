@@ -19,6 +19,8 @@ const securityHeaders = {
     "media-src 'none'",
     "worker-src 'none'",
     "connect-src 'self' https://cloudflareinsights.com",
+    "https://www.googletagmanager.com",
+    "https://www.google-analytics.com",
     "upgrade-insecure-requests",
   ],
   "cross-origin-opener-policy": "same-origin",
@@ -44,7 +46,7 @@ const resources = [
   { path: "/sitemap.xml", status: 200, type: "application/xml", cache: "public, max-age=3600, must-revalidate", language: "zh-Hant-TW" },
   { path: "/manifest.webmanifest", status: 200, type: "application/manifest+json", cache: "public, max-age=3600, must-revalidate", language: "zh-Hant-TW" },
   { path: "/llms.txt", status: 200, type: "text/plain", cache: "public, max-age=3600, must-revalidate", language: "zh-Hant-TW" },
-  { path: "/assets/styles-20260617-audit96.css", status: 200, type: "text/css", cache: "public, max-age=31536000, immutable", asset: true },
+  { path: "/assets/styles-20261220-polish.css", status: 200, type: "text/css", cache: "public, max-age=31536000, immutable", asset: true },
   { path: "/assets/site.js?v=20260617-audit96", status: 200, type: "javascript", cache: "public, max-age=31536000, immutable", asset: true },
   { path: "/assets/images/vita-icon.png?v=20260617-audit96", status: 200, type: "image/png", cache: "public, max-age=31536000, immutable", asset: true },
   ...(isPreview ? [
