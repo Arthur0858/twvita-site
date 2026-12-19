@@ -1,5 +1,5 @@
 export const currentAssets = [
-  "/assets/styles-20261220-cinema-v2.css",
+  "/assets/styles-20261220-sitewide.css",
   "/assets/site-20261104-menu.js",
   "/assets/ga4-20261220.js",
   "/assets/cinema-20261220.js",
@@ -8,6 +8,7 @@ export const currentAssets = [
 
 export const obsoleteAssets = [
   "/assets/styles.css",
+  "/assets/styles-20261220-cinema-v2.css",
   "/assets/styles-20261220-editorial.css",
   "/assets/styles-20260617-audit96.css",
   "/assets/styles-20260617-audit95.css",
