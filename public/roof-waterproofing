@@ -32,7 +32,7 @@
   <meta name="twitter:image" content="https://twvita.com.tw/assets/images/twvita-social-card-20260617.jpg">
   <meta name="twitter:image:alt" content="臺灣耘達防水工程公司分享圖">
   <link rel="preload" as="image" href="/assets/images/private-shop-roof-720.webp" imagesrcset="/assets/images/private-shop-roof-720.webp 720w, /assets/images/private-shop-roof-1200.webp 1200w, /assets/images/private-shop-roof.webp 1448w" imagesizes="(max-width: 760px) 100vw, 50vw" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/styles-20261220-cinema-v2.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-sitewide.css">
   <script type="application/ld+json">
 {
 "@context": "https://schema.org",
@@ -275,20 +275,19 @@
 
 </script>
 </head>
-<body>
-  <div class="cinema-progress" aria-hidden="true"></div>
+<body class="page-pro">
   <a class="skip-link" href="#main">跳到主要內容</a>
   <header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="臺灣耘達首頁"><span class="brand-mark"><img src="/assets/images/vita-icon.png?v=20260617-audit96" width="512" height="512" alt="" aria-hidden="true" decoding="async"></span><span><strong>臺灣耘達股份有限公司</strong><span>專業防水工程公司</span></span></a><span class="service-area">目前服務範圍：雙北地區</span><button class="menu-button" type="button" data-menu-button aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button><nav class="site-nav" id="site-nav" data-site-nav aria-label="主選單"><a href="/">首頁</a><a href="/about">公司簡介</a><a href="/roof-waterproofing" aria-current="page">屋頂防水</a><a href="/tank-pool-waterproofing">水塔水池</a><a href="/projects">工程實績</a><a href="/contact">聯絡我們</a></nav></div></header>
   <main id="main" tabindex="-1">
-    <section class="page-title page-title-cinema"><div class="section-inner"><p class="eyebrow">屋頂防水</p><h1>屋頂、女兒牆與設備周邊防水工程</h1><p>屋頂或頂樓一下雨就漏水、天花板出現水痕？服務雙北地區，針對屋面老化、雨後水痕與反覆滲漏，先釐清問題再安排修繕。臺灣耘達協助雙北地區的社區與屋主，先釐清雨水從哪裡滲入，再安排合適的屋頂防水修繕。</p></div></section>
+    <section class="pro-head"><div class="section-inner"><p class="pro-kicker">SERVICE 02｜屋頂與女兒牆</p><h1>屋頂、女兒牆與設備周邊防水工程</h1><p>屋頂或頂樓一下雨就漏水、天花板出現水痕？服務雙北地區，針對屋面老化、雨後水痕與反覆滲漏，先釐清問題再安排修繕。臺灣耘達協助雙北地區的社區與屋主，先釐清雨水從哪裡滲入，再安排合適的屋頂防水修繕。</p></div></section>
     <section class="section">
-      <div class="section-inner split photo-wide">
-        <div class="text-flow" data-reveal>
+      <div class="section-inner photo-wide">
+        <div class="text-flow">
           <h2>屋頂問題通常不只是一個破點。</h2>
           <p>PVC/TPO 防水系統可外曝使用，接縫以焊接形成連續防水層。實際做法仍需看日曬、排水坡度、既有表面、女兒牆高度與設備穿孔。</p>
           <p>常見案場包含公寓頂樓、社區公共區域、店面後場、鐵皮屋、小型廠辦與倉庫。</p>
         </div>
-        <picture data-reveal="media">
+        <picture>
           <source srcset="/assets/images/private-shop-roof-720.webp 720w, /assets/images/private-shop-roof-1200.webp 1200w, /assets/images/private-shop-roof.webp 1448w" sizes="100vw" type="image/webp">
           <img src="/assets/images/private-shop-roof.jpg" width="1448" height="1086" alt="屋頂設備基座與管線周邊防水處理" fetchpriority="high" decoding="async">
         </picture>
@@ -304,13 +303,13 @@
         </ul>
       </div>
     </section>
-    <section class="section cinema-dark">
+    <section class="section alt">
       <div class="section-inner">
         <div class="section-head"><p class="eyebrow">建議先評估</p><h2>反覆滲漏時，要回頭檢查整體屋面條件。</h2><p>常見原因包含排水坡度不足、女兒牆收邊不連續、設備基座周邊開裂、管線穿孔與既有材料老化。</p></div>
         <div class="grid three">
-          <article class="card" data-reveal><div class="card-body"><h3>雨後才出現水痕</h3><p>常與積水、排水口堵塞或屋面坡度不足有關。</p></div></article>
-          <article class="card" data-reveal><div class="card-body"><h3>局部補修後仍復發</h3><p>需確認既有材料是否剝離、破損或已失去連續性。</p></div></article>
-          <article class="card" data-reveal><div class="card-body"><h3>設備周邊滲漏</h3><p>冷氣、管線、基座與女兒牆交接處需細部處理。</p></div></article>
+          <article class="card pro-card"><span class="pro-num" aria-hidden="true">01</span><h3>雨後才出現水痕</h3><p>常與積水、排水口堵塞或屋面坡度不足有關。</p></article>
+          <article class="card pro-card"><span class="pro-num" aria-hidden="true">02</span><h3>局部補修後仍復發</h3><p>需確認既有材料是否剝離、破損或已失去連續性。</p></article>
+          <article class="card pro-card"><span class="pro-num" aria-hidden="true">03</span><h3>設備周邊滲漏</h3><p>冷氣、管線、基座與女兒牆交接處需細部處理。</p></article>
         </div>
       </div>
     </section>
@@ -340,21 +339,20 @@
           <h2 id="roof-steps-title">屋頂漏水從反映到收尾的四個階段。</h2>
         </div>
         <ol class="step-list">
-          <li class="step-card" data-reveal><span class="step-num" aria-hidden="true">01</span><h3>滲漏通報</h3><p>說明屋頂或頂樓位置、水痕出現的時機與曾補修方式。</p></li>
-          <li class="step-card" data-reveal><span class="step-num" aria-hidden="true">02</span><h3>屋況查看</h3><p>檢查排水坡度、女兒牆收邊、排水口與設備基座周邊。</p></li>
-          <li class="step-card" data-reveal><span class="step-num" aria-hidden="true">03</span><h3>修繕作業</h3><p>依屋面條件決定局部整修或較大範圍的處理方式。</p></li>
-          <li class="step-card" data-reveal><span class="step-num" aria-hidden="true">04</span><h3>完工確認</h3><p>確認完成範圍，並交代後續可檢查的位置。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">01</span><h3>滲漏通報</h3><p>說明屋頂或頂樓位置、水痕出現的時機與曾補修方式。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">02</span><h3>屋況查看</h3><p>檢查排水坡度、女兒牆收邊、排水口與設備基座周邊。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">03</span><h3>修繕作業</h3><p>依屋面條件決定局部整修或較大範圍的處理方式。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">04</span><h3>完工確認</h3><p>確認完成範圍，並交代後續可檢查的位置。</p></li>
         </ol>
       </div>
     </section>
-    <section class="cta-band">
-      <div class="section-inner" data-reveal><div><h2>屋頂反覆滲水，先說明發生時機。</h2><p>雨後、連續降雨、冷氣排水或清洗後才出現水痕，處理方向會不同；先把發生情境說清楚，後續才好判斷檢查順序。</p></div><div class="cta-actions"><a class="button" href="tel:+886228120021" aria-label="來電洽詢臺灣耘達防水工程">來電洽詢</a><a class="button secondary" href="mailto:vitawaterproof@gmail.com?subject=%E8%87%BA%E7%81%A3%E8%80%98%E9%81%94%E9%98%B2%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%A9%95%E4%BC%B0&amp;body=%E5%BB%BA%E7%AF%89%E9%A1%9E%E5%9E%8B%EF%BC%9A%0A%E5%95%8F%E9%A1%8C%E4%BD%8D%E7%BD%AE%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%B0%BA%E5%AF%B8%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%EF%BC%9A%0A%E5%8F%AF%E8%81%AF%E7%B5%A1%E6%99%82%E9%96%93%EF%BC%9A" data-email-link aria-label="Email 洽詢臺灣耘達">Email 洽詢</a></div></div>
+    <section class="cta-band expert-close">
+      <div class="section-inner"><div><p class="close-eyebrow">INQUIRY｜屋頂與女兒牆洽詢</p><h2>屋頂反覆滲水，先說明發生時機。</h2><p>雨後、連續降雨、冷氣排水或清洗後才出現水痕，處理方向會不同；先把發生情境說清楚，後續才好判斷檢查順序。</p></div><div class="cta-actions"><a class="button" href="tel:+886228120021" aria-label="來電洽詢臺灣耘達防水工程">來電洽詢</a><a class="button secondary" href="mailto:vitawaterproof@gmail.com?subject=%E8%87%BA%E7%81%A3%E8%80%98%E9%81%94%E9%98%B2%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%A9%95%E4%BC%B0&amp;body=%E5%BB%BA%E7%AF%89%E9%A1%9E%E5%9E%8B%EF%BC%9A%0A%E5%95%8F%E9%A1%8C%E4%BD%8D%E7%BD%AE%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%B0%BA%E5%AF%B8%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%EF%BC%9A%0A%E5%8F%AF%E8%81%AF%E7%B5%A1%E6%99%82%E9%96%93%EF%BC%9A" data-email-link aria-label="Email 洽詢臺灣耘達">Email 洽詢</a></div></div>
     </section>
   </main>
   <nav class="sticky-contact" aria-label="快速聯絡"><a href="tel:+886228120021" aria-label="來電洽詢臺灣耘達防水工程">來電洽詢</a><a href="mailto:vitawaterproof@gmail.com?subject=%E8%87%BA%E7%81%A3%E8%80%98%E9%81%94%E9%98%B2%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%A9%95%E4%BC%B0&amp;body=%E5%BB%BA%E7%AF%89%E9%A1%9E%E5%9E%8B%EF%BC%9A%0A%E5%95%8F%E9%A1%8C%E4%BD%8D%E7%BD%AE%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%B0%BA%E5%AF%B8%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%EF%BC%9A%0A%E5%8F%AF%E8%81%AF%E7%B5%A1%E6%99%82%E9%96%93%EF%BC%9A" data-email-link aria-label="Email 洽詢臺灣耘達">Email 洽詢</a></nav>
   <footer class="site-footer"><div class="footer-inner"><div><strong>臺灣耘達股份有限公司</strong><div class="small">11172 台北市士林區永平街9巷16號</div><div class="small">TEL：<a href="tel:+886228120021" aria-label="臺灣耘達電話 (02)2812-0021">(02)2812-0021</a> / E-mail：<span data-email-text>vitawaterproof [at] gmail.com</span></div></div><div class="footer-links"><a href="/contact">聯絡我們</a><a href="/projects">工程實績</a></div></div></footer>
   <script src="/assets/site-20261104-menu.js" defer></script>
-  <script src="/assets/cinema-20261220.js" defer></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GXN0Q2J6X6"></script>
   <script src="/assets/ga4-20261220.js" defer></script>
 </body>
