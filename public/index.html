@@ -32,7 +32,7 @@
   <meta name="twitter:image" content="https://twvita.com.tw/assets/images/twvita-social-card-20260617.jpg">
   <meta name="twitter:image:alt" content="臺灣耘達防水工程公司分享圖">
   <link rel="preload" as="image" href="/assets/images/private-rooftop-repair-640.webp" imagesrcset="/assets/images/private-rooftop-repair-640.webp 640w, /assets/images/private-rooftop-repair-1280.webp 1280w" imagesizes="(max-width: 760px) 100vw, 45vw" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/styles-20261220-polish.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-v2.css">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -259,27 +259,29 @@
           <h2>先看現場條件，再安排合適工法。</h2>
           <p>滲水處理不能只看表面裂縫。屋面坡度、排水口、女兒牆、既有防水層與使用中的設備，都會影響修繕範圍與責任邊界。</p>
         </div>
-        <div class="grid three">
-          <article class="card media-card">
-            <picture>
-              <source srcset="/assets/images/private-shop-roof-640.webp 640w, /assets/images/private-shop-roof-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 33vw" type="image/webp">
-              <img src="/assets/images/private-shop-roof.jpg" width="1448" height="1086" alt="設備基座與管線周邊防水收邊" loading="lazy" fetchpriority="low" decoding="async">
-            </picture>
-            <div class="card-body">
-              <h3>屋頂與設備周邊防水</h3>
-              <p>適用公寓頂樓、鐵皮屋、店面後場與小型廠辦，重點確認排水坡度、女兒牆與設備基座收邊。</p>
-              <p><a href="/roof-waterproofing">了解屋頂防水</a></p>
-            </div>
-          </article>
+        <div class="grid three route-grid">
           <article class="card media-card">
             <picture>
               <source srcset="/assets/images/private-tank-lining-640.webp 640w, /assets/images/private-tank-lining-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 33vw" type="image/webp">
               <img src="/assets/images/private-tank-lining.jpg" width="1448" height="1086" alt="水箱或池體內襯防水處理" loading="lazy" fetchpriority="low" decoding="async">
             </picture>
             <div class="card-body">
-              <h3>水塔、水箱與池體處理</h3>
-              <p>針對裂縫、接縫與內襯老化，評估材料相容性、停用時間與後續檢修條件。</p>
-              <p><a href="/tank-pool-waterproofing">了解蓄水修繕</a></p>
+              <span class="route-num" aria-hidden="true">01</span>
+              <h3>水塔／蓄水池漏水修繕</h3>
+              <p>適合住家水塔、社區水箱、蓄水池與景觀池，針對裂縫、接縫與內襯老化評估。</p>
+              <p><a href="/tank-pool-waterproofing">查看水塔蓄水池修繕</a></p>
+            </div>
+          </article>
+          <article class="card media-card">
+            <picture>
+              <source srcset="/assets/images/private-shop-roof-640.webp 640w, /assets/images/private-shop-roof-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 33vw" type="image/webp">
+              <img src="/assets/images/private-shop-roof.jpg" width="1448" height="1086" alt="設備基座與管線周邊防水收邊" loading="lazy" fetchpriority="low" decoding="async">
+            </picture>
+            <div class="card-body">
+              <span class="route-num" aria-hidden="true">02</span>
+              <h3>屋頂／頂樓防水工程</h3>
+              <p>適合公寓頂樓、鐵皮屋、店面後場與小型廠辦，重點確認排水坡度、女兒牆與設備基座收邊。</p>
+              <p><a href="/roof-waterproofing">查看屋頂頂樓防水</a></p>
             </div>
           </article>
           <article class="card media-card">
@@ -288,9 +290,10 @@
               <img src="/assets/images/site-roof-detail.jpg" width="1536" height="1024" alt="防水細部收邊施工" loading="lazy" fetchpriority="low" decoding="async">
             </picture>
             <div class="card-body">
-              <h3>工程式細部處理</h3>
-              <p>接縫、轉角、管線穿孔與設備基座需完整收邊，避免滲漏由薄弱節點再次擴散。</p>
-              <p><a href="/projects">查看工程實績</a></p>
+              <span class="route-num" aria-hidden="true">03</span>
+              <h3>現場評估與聯絡方式</h3>
+              <p>適合管委會與屋主，先整理建築類型、滲漏位置、現況與可作業時段，再決定是否到場查看。</p>
+              <p><a href="/contact#inquiry-info">查看需要準備的資料</a></p>
             </div>
           </article>
         </div>
@@ -338,15 +341,22 @@
       </div>
     </section>
 
-    <section class="cta-band">
-      <div class="section-inner">
-        <div>
-          <h2>把現場條件說清楚，評估會更快。</h2>
+    <section class="cta-band company-close" aria-labelledby="home-close-title">
+      <div class="section-inner close-grid">
+        <div class="close-info">
+          <h2 id="home-close-title">把現場條件說清楚，評估會更快。</h2>
           <p>來電或 Email 說明位置、發生時機、曾修補方式與可施工時段，後續再判斷是否需要到場查看。</p>
+          <dl class="company-facts">
+            <div><dt>公司名稱</dt><dd>臺灣耘達股份有限公司</dd></div>
+            <div><dt>服務範圍</dt><dd>雙北地區</dd></div>
+            <div><dt>聯絡電話</dt><dd><a href="tel:+886228120021" aria-label="臺灣耘達電話 (02)2812-0021">(02)2812-0021</a></dd></div>
+            <div><dt>電子郵件</dt><dd><span data-email-text>vitawaterproof [at] gmail.com</span></dd></div>
+            <div><dt>地址</dt><dd>11172 台北市士林區永平街9巷16號</dd></div>
+          </dl>
         </div>
-        <div class="cta-actions">
+        <div class="close-actions">
           <a class="button" href="tel:+886228120021" aria-label="來電洽詢臺灣耘達防水工程">來電洽詢</a>
-          <a class="button" href="mailto:vitawaterproof@gmail.com?subject=%E8%87%BA%E7%81%A3%E8%80%98%E9%81%94%E9%98%B2%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%A9%95%E4%BC%B0&amp;body=%E5%BB%BA%E7%AF%89%E9%A1%9E%E5%9E%8B%EF%BC%9A%0A%E5%95%8F%E9%A1%8C%E4%BD%8D%E7%BD%AE%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%B0%BA%E5%AF%B8%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%EF%BC%9A%0A%E5%8F%AF%E8%81%AF%E7%B5%A1%E6%99%82%E9%96%93%EF%BC%9A" data-email-link aria-label="Email 洽詢臺灣耘達">Email 洽詢</a>
+          <a class="quiet-link" href="mailto:vitawaterproof@gmail.com?subject=%E8%87%BA%E7%81%A3%E8%80%98%E9%81%94%E9%98%B2%E6%B0%B4%E5%B7%A5%E7%A8%8B%E8%A9%95%E4%BC%B0&amp;body=%E5%BB%BA%E7%AF%89%E9%A1%9E%E5%9E%8B%EF%BC%9A%0A%E5%95%8F%E9%A1%8C%E4%BD%8D%E7%BD%AE%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%B0%BA%E5%AF%B8%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%EF%BC%9A%0A%E5%8F%AF%E8%81%AF%E7%B5%A1%E6%99%82%E9%96%93%EF%BC%9A" data-email-link aria-label="Email 洽詢臺灣耘達">改用 Email 洽詢</a>
         </div>
       </div>
     </section>

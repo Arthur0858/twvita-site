@@ -7,7 +7,7 @@ const budgets = [
   { path: "/tank-pool-waterproofing", status: 200, maxBytes: 24000, contentType: "text/html", cacheIncludes: "max-age=0" },
   { path: "/projects", status: 200, maxBytes: 24000, contentType: "text/html", cacheIncludes: "max-age=0" },
   { path: "/contact", status: 200, maxBytes: 18000, contentType: "text/html", cacheIncludes: "max-age=0" },
-  { path: "/assets/styles-20261220-polish.css", status: 200, maxBytes: 22000, contentType: "text/css", cacheIncludes: "immutable" },
+  { path: "/assets/styles-20261220-v2.css", status: 200, maxBytes: 22000, contentType: "text/css", cacheIncludes: "immutable" },
   { path: "/assets/site.js?v=20260617-audit96", status: 200, maxBytes: 4000, contentType: "javascript", cacheIncludes: "immutable" },
   { path: "/assets/images/vita-icon.png?v=20260617-audit96", status: 200, maxBytes: 13000, contentType: "image/png", cacheIncludes: "immutable" },
   { path: "/assets/images/twvita-social-card-20260617.jpg", status: 200, maxBytes: 110000, contentType: "image/jpeg", cacheIncludes: "immutable" },
@@ -43,7 +43,7 @@ for (const budget of budgets) {
   if (!cacheControl.includes(budget.cacheIncludes)) {
     issues.push(`${url}: expected cache-control including ${budget.cacheIncludes}, got ${cacheControl || "none"}`);
   }
-  if (["/", "/assets/styles-20261220-polish.css", "/assets/site.js?v=20260617-audit96", "/assets/images/private-rooftop-repair-720.webp"].includes(budget.path)) {
+  if (["/", "/assets/styles-20261220-v2.css", "/assets/site.js?v=20260617-audit96", "/assets/images/private-rooftop-repair-720.webp"].includes(budget.path)) {
     totalCriticalBytes += body.byteLength;
   }
 }

@@ -486,7 +486,7 @@ const readImageSize = (() => {
 
 const worker = read("public/_worker.js");
 const siteJs = read("public/assets/site-20261104-menu.js");
-const styles = read("public/assets/styles-20261220-polish.css");
+const styles = read("public/assets/styles-20261220-v2.css");
 
 function cssBraceSummary(css) {
   let depth = 0;
@@ -534,9 +534,9 @@ if (fs.existsSync(path.join(publicDir, "assets", "styles.css"))) {
 }
 const versionedStylesheets = fs
   .readdirSync(path.join(publicDir, "assets"))
-  .filter((fileName) => /^styles-(?:20260617-audit\d+|20261220-polish)\.css$/.test(fileName));
-if (versionedStylesheets.length !== 1 || versionedStylesheets[0] !== "styles-20261220-polish.css") {
-  issues.push(`assets: expected only styles-20261220-polish.css, found ${versionedStylesheets.join(", ")}`);
+  .filter((fileName) => /^styles-(?:20260617-audit\d+|20261220-v2)\.css$/.test(fileName));
+if (versionedStylesheets.length !== 1 || versionedStylesheets[0] !== "styles-20261220-v2.css") {
+  issues.push(`assets: expected only styles-20261220-v2.css, found ${versionedStylesheets.join(", ")}`);
 }
 if (worker.includes("unsafe-inline")) {
   issues.push("_worker.js: CSP must not contain unsafe-inline");
@@ -870,7 +870,7 @@ for (const file of htmlFiles) {
   if (!html.includes('<script src="/assets/site-20261104-menu.js" defer></script>')) {
     issues.push(`${file}: expected the current versioned site script`);
   }
-  if (!html.includes('<link rel="stylesheet" href="/assets/styles-20261220-polish.css">')) {
+  if (!html.includes('<link rel="stylesheet" href="/assets/styles-20261220-v2.css">')) {
     issues.push(`${file}: should use the cache-fresh stylesheet file`);
   }
   if (file === "404.html" && !html.includes('<meta name="robots" content="noindex, nofollow">')) {

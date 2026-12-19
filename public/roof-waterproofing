@@ -32,7 +32,7 @@
   <meta name="twitter:image" content="https://twvita.com.tw/assets/images/twvita-social-card-20260617.jpg">
   <meta name="twitter:image:alt" content="臺灣耘達防水工程公司分享圖">
   <link rel="preload" as="image" href="/assets/images/private-shop-roof-720.webp" imagesrcset="/assets/images/private-shop-roof-720.webp 720w, /assets/images/private-shop-roof-1200.webp 1200w, /assets/images/private-shop-roof.webp 1448w" imagesizes="(max-width: 760px) 100vw, 50vw" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/styles-20261220-polish.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-v2.css">
   <script type="application/ld+json">
   {
       "@context": "https://schema.org",
@@ -328,6 +328,20 @@
             <p>可先提供屋頂全景、水痕位置、排水口、女兒牆、設備基座與曾修補區域。這些資料能幫助先判斷是否需要現場勘查與可能施工範圍。</p>
           </details>
         </div>
+      </div>
+    </section>
+    <section class="section process-section" aria-labelledby="roof-steps-title">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow">處理順序</p>
+          <h2 id="roof-steps-title">屋頂漏水從反映到收尾的四個階段。</h2>
+        </div>
+        <ol class="step-list">
+          <li class="step-card"><span class="step-num" aria-hidden="true">01</span><h3>滲漏通報</h3><p>說明屋頂或頂樓位置、水痕出現的時機與曾補修方式。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">02</span><h3>屋況查看</h3><p>檢查排水坡度、女兒牆收邊、排水口與設備基座周邊。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">03</span><h3>修繕作業</h3><p>依屋面條件決定局部整修或較大範圍的處理方式。</p></li>
+          <li class="step-card"><span class="step-num" aria-hidden="true">04</span><h3>完工確認</h3><p>確認完成範圍，並交代後續可檢查的位置。</p></li>
+        </ol>
       </div>
     </section>
     <section class="cta-band">
