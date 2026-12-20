@@ -32,7 +32,7 @@
   <meta name="twitter:image" content="https://twvita.com.tw/assets/images/twvita-social-card-20260617.jpg">
   <meta name="twitter:image:alt" content="臺灣耘達防水工程公司分享圖">
   <link rel="preload" as="image" href="/assets/images/private-tank-lining-720.webp" imagesrcset="/assets/images/private-tank-lining-720.webp 720w, /assets/images/private-tank-lining-1200.webp 1200w, /assets/images/private-tank-lining.webp 1448w" imagesizes="(max-width: 760px) 100vw, 50vw" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/styles-20261220-sitewide.css">
+  <link rel="stylesheet" href="/assets/styles-20261220-painpoints.css">
   <script type="application/ld+json">
 {
 "@context": "https://schema.org",

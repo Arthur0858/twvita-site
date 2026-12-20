@@ -26,7 +26,7 @@ const checks = [
     contentLanguage: baseUrl.endsWith(".pages.dev") ? "zh-Hant-TW" : undefined,
   },
   { path: "/sitemap.xml", status: 200, mustContain: ["https://twvita.com.tw/contact"] },
-  { path: "/assets/styles-20261220-sitewide.css", status: 200, minBytes: 15000, mustContain: [".site-header", "@media (prefers-reduced-motion: reduce)", "transition-duration: 0.01ms !important", "@media (forced-colors: active)", "background: ButtonFace", "width: 46px", "height: 46px", "min-height: 44px", "bottom: calc(10px + env(safe-area-inset-bottom, 0px))", "min-height: 48px", "padding-bottom: calc(12rem + env(safe-area-inset-bottom, 0px))", "padding: 1.45rem 1rem 1.55rem", "line-height: 1.62", "padding: 2.2rem 0 2.6rem"], checkContentLanguage: false },
+  { path: "/assets/styles-20261220-painpoints.css", status: 200, minBytes: 15000, mustContain: [".site-header", "@media (prefers-reduced-motion: reduce)", "transition-duration: 0.01ms !important", "@media (forced-colors: active)", "background: ButtonFace", "width: 46px", "height: 46px", "min-height: 44px", "bottom: calc(10px + env(safe-area-inset-bottom, 0px))", "min-height: 48px", "padding-bottom: calc(12rem + env(safe-area-inset-bottom, 0px))", "padding: 1.45rem 1rem 1.55rem", "line-height: 1.62", "padding: 2.2rem 0 2.6rem"], checkContentLanguage: false },
   { path: "/assets/site.js?v=20260617-audit96", status: 200, minBytes: 1800, mustContain: ["data-email-link", "臺灣耘達防水工程評估", "使用限制：", "可聯絡時間：", "aria-hidden", "desktopQuery.matches", "setAttribute(\"inert\"", "removeAttribute(\"inert\")", ".sticky-contact a[href='tel:+886228120021']", "link.textContent = \"來電洽詢\""], checkContentLanguage: false },
 ];
 
